@@ -37,3 +37,7 @@ Platform: MX Linux / Debian-based Linux distributions.
 Project source code and future updates are available in this repository.
 
 More information and installation instructions will be added here.
+
+## Screenshot
+
+![ClockROK-RGB Settings](Screenshot_2026-12-19_21-19-47.png)
