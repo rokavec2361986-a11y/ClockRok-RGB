@@ -15,6 +15,8 @@ All applicable copyright and intellectual property rights in the original work r
 
 Downloading or using ClockROK-RGB does not transfer ownership or authorship rights to anyone.
 
+The ClockROK-RGB source code is proprietary and is not publicly distributed. No permission is granted to access, extract, publish, copy, or redistribute the private source code without prior written authorization from the author.
+
 ### 2. Free Use
 
 ClockROK-RGB is provided free of charge.
@@ -55,7 +57,7 @@ Nothing in these terms is intended to restrict rights that users may have under 
 
 Official releases of ClockROK-RGB are published through the author's GitHub repository:
 
-https://github.com/rokavec2361986-a11y/ClockROK-RGB
+https://github.com/rokavec2361986-a11y/ClockRok-RGB
 
 Users are encouraged to share the official project and release links with other Linux users.
 
