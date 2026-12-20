@@ -1,0 +1,74 @@
+# CLOCKROK-RGB 2.0
+## COPYRIGHT NOTICE AND TERMS OF USE
+
+**Copyright © 2026 Mario Rokavec. All Rights Reserved.**
+
+ClockROK-RGB is a free, non-commercial software project created and maintained by Mario Rokavec, primarily for the MX Linux and Debian-based Linux communities.
+
+The project is offered freely as a contribution to the Linux community. It is not intended to generate income, profit or commercial benefit for the author or any third party.
+
+### 1. Authorship and Copyright
+
+Mario Rokavec is the original creator and maintainer of the ClockROK-RGB project.
+
+All applicable copyright and intellectual property rights in the original work remain with their respective rights holders.
+
+Downloading or using ClockROK-RGB does not transfer ownership or authorship rights to anyone.
+
+### 2. Free Use
+
+ClockROK-RGB is provided free of charge.
+
+Users are welcome to download, install and use the officially released application for personal, non-commercial purposes without paying any fee.
+
+The project is intended to remain free and non-commercial.
+
+### 3. No Commercial Exploitation
+
+No person or organization is authorized to make money from ClockROK-RGB without prior written permission from the author.
+
+This includes, but is not limited to:
+
+- Selling the application or copies of it.
+- Charging users for downloading, accessing or installing it.
+- Including it in paid software packages, commercial distributions or paid collections.
+- Offering it as part of a paid product or service.
+- Commercially exploiting the application or presenting it as a revenue-generating product.
+
+The fact that the application is freely available does not grant anyone permission to use it for commercial purposes.
+
+### 4. Modifications and Redistribution
+
+The author retains the rights to control the distribution and publication of official versions of ClockROK-RGB.
+
+Without prior written permission from the author, no one may:
+
+- Publish or distribute modified versions of ClockROK-RGB.
+- Present modified versions as official releases.
+- Claim authorship or ownership of the original project.
+- Remove or alter copyright and author attribution notices.
+- Use the original project to create a competing commercial product.
+
+Nothing in these terms is intended to restrict rights that users may have under applicable mandatory law.
+
+### 5. Official Releases
+
+Official releases of ClockROK-RGB are published through the author's GitHub repository:
+
+https://github.com/rokavec2361986-a11y/ClockROK-RGB
+
+Users are encouraged to share the official project and release links with other Linux users.
+
+### 6. Purpose of the Project
+
+ClockROK-RGB was created as a personal project and is shared freely as a contribution to the Linux community.
+
+Its purpose is to provide a useful application to other users, not to create a commercial product or an opportunity for third parties to make money from someone else's work.
+
+### 7. Contact and Permissions
+
+Any request for permission to redistribute, modify, publish or commercially use ClockROK-RGB beyond the uses expressly allowed above must be submitted to the author through the official GitHub repository.
+
+**Original Creator and Maintainer:** Mario Rokavec  
+**Project:** ClockROK-RGB  
+**Repository:** https://github.com/rokavec2361986-a11y/ClockROK-RGB
