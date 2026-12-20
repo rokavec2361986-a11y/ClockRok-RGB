@@ -42,9 +42,15 @@ I hope other users will find it useful too!
 
 The application and its public releases are available in this repository. The source code is kept private.
 
-## Screenshot
+## Screenshots
 
-![ClockROK-RGB Settings](Screenshot_2026-12-19_21-19-47.png)
+### ClockRok-RGB – Digital Clock
+
+![ClockRok-RGB running on MX Linux](Screenshot_2026-12-19_21-19-47.png)
+
+### ClockRok-RGB – Settings Interface
+
+![ClockRok-RGB Settings](Screenshot_2026-12-20_16-49-00.png)
 
 ## Download
 
