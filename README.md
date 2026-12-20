@@ -1,13 +1,14 @@
-
 # ClockROK-RGB 2.0
 
-### A practical RGB desktop clock for MX Linux and Debian-based distributions
+### A customizable RGB screensaver for MX Linux and Debian-based distributions
 
-ClockROK-RGB is a customizable digital RGB desktop clock developed primarily for MX Linux and other Debian-based Linux distributions.
+ClockROK-RGB is a customizable RGB screensaver developed primarily for MX Linux and other Debian-based Linux distributions.
+
+It activates automatically after the period of inactivity configured in the Linux screensaver settings. Its appearance and other options are managed through a separate graphical settings interface.
 
 ## Why I Created ClockROK-RGB
 
-I wasn't satisfied with the available screen saver options in MX Linux, so I decided to create my own alternative.
+I wasn't satisfied with the available screensaver options in MX Linux, so I decided to create my own alternative.
 
 I wanted something practical, useful and visually appealing, with a customizable RGB clock display.
 
@@ -15,7 +16,8 @@ That's how ClockROK-RGB was created.
 
 ## Main Features
 
-- Customizable RGB digital clock.
+- Customizable RGB screensaver clock.
+- Automatic activation through Linux screensaver settings.
 - Separate graphical settings interface.
 - Support for local fonts.
 - User settings are preserved.
@@ -38,7 +40,7 @@ I hope other users will find it useful too!
 **Target platforms:** MX Linux and Debian-based Linux distributions  
 **Current stable release:** 2.0.2
 
-The source code and future updates are available in this repository.
+The application and its public releases are available in this repository. The source code is kept private.
 
 ## Screenshot
 
@@ -58,6 +60,16 @@ The latest stable release is **ClockROK-RGB 2.0.2**.
 4. After installation, launch ClockROK-RGB from your applications menu.
 
 The package declares its required dependencies, which are handled by the package manager.
+
+## Development and Source Code
+
+ClockROK-RGB is my own project, developed with the help of AI tools. AI was used as an assistant during development, mainly for coding assistance, troubleshooting and improvements.
+
+The project idea, development direction and final decisions are mine. AI did not create the entire application on its own.
+
+I am the creator and maintainer of ClockROK-RGB.
+
+The source code is kept private. The application is freely available for download as a Debian installation package (.deb).
 
 ## Feedback and Community
 
