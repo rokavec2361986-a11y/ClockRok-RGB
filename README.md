@@ -46,11 +46,11 @@ The application and its public releases are available in this repository. The so
 
 ### ClockRok-RGB – Digital Clock
 
-![ClockRok-RGB running on MX Linux](Screenshot_2026-12-19_21-19-47.png)
+![ClockRok-RGB Settings](Screenshot_2026-12-20_16-49-00.png)
 
 ### ClockRok-RGB – Settings Interface
 
-![ClockRok-RGB Settings](Screenshot_2026-12-20_16-49-00.png)
+![ClockRok-RGB running on MX Linux](Screenshot_2026-12-19_21-19-47.png)
 
 ## Download
 
