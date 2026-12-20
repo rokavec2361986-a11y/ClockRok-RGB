@@ -1,6 +1,6 @@
-# ClockROK-RGB 2.0
+# ClockRok-RGB 2.0
 
-### A customizable RGB screensaver for MX Linux and Debian-based distributions
+### A customizable RGB digital clock screensaver for Linux
 
 ClockROK-RGB is a customizable RGB screensaver developed primarily for MX Linux and other Debian-based Linux distributions.
 
